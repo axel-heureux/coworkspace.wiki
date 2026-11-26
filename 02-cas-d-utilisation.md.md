@@ -2,7 +2,8 @@
 
 ## 1. Diagramme de Cas d'Utilisation (Mermaid)
 
-<img width="4352" height="8192" alt="CoWorkSpace Reservation Ecosystem-2026-11-26-114243" src="https://github.com/user-attachments/assets/43335afd-15c4-4f61-93cf-366c9c3a4dd5" />
+[CoWorkSpace Reservation Ecosystem-2026-11-26-114506.pdf](https://github.com/user-attachments/files/35461888/CoWorkSpace.Reservation.Ecosystem-2026-11-26-114506.pdf)
+
 
 ## 2. Description des Cas d'Utilisation
 
