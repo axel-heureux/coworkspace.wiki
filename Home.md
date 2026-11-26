@@ -9,7 +9,7 @@ Bienvenue sur la documentation officielle du projet **CoWork'Space**. Ce wiki re
 Cliquez sur l'un des liens ci-dessous pour accéder directement à la section souhaitée :
 
 ### 1. 🏗️ [Architecture et Choix Techniques](./01-architecture-et-choix-techniques.md)
-* **Présentation de la Stack :** Backend Symfony 7, Frontend React SPA, MySQL & Doctrine ORM.
+* **Présentation de la Stack :** Backend Symfony 7, Frontend React SPA, Postgre& Doctrine ORM.
 * **Justification du projet solo :** Pourquoi Symfony a été choisi pour accélérer le développement en 2 semaines par rapport à du PHP natif.
 * **Sécurité & Packages :** Utilisation des composants JWT, Mailer et Serializer.
 
