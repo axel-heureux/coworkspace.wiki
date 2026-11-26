@@ -2,74 +2,7 @@
 
 ## 1. Diagramme de Cas d'Utilisation (Mermaid)
 
-```mermaid
-graph LR
-    %% Définition des acteurs
-    subgraph Acteurs
-        U[Membre / Utilisateur]
-        A[Administrateur]
-        S[Système / Worker Email]
-    end
-
-    %% Définition du système CoWork'Space
-    subgraph CoWorkSpace_System["CoWork'Space MVP"]
-        
-        %% Module Authentification & Profil
-        subgraph Auth_Module["Authentification & Profil"]
-            UC1(("S'inscrire & Valider Email"))
-            UC2(("S'authentifier JWT"))
-            UC3(("Gérer son profil"))
-        end
-
-        %% Module Espaces & Visualisation
-        subgraph View_Module["Visualisation & Consultation"]
-            UC4(("Consulter le plan & statut des salles"))
-            UC5(("Filtrer les espaces"))
-        end
-
-        %% Module Réservation
-        subgraph Booking_Module["Gestion des Réservations"]
-            UC6(("Réserver un espace"))
-            UC7(("Modifier / Annuler une réservation"))
-        end
-
-        %% Module Administration
-        subgraph Admin_Module["Administration"]
-            UC9(("Valider manuellement les membres"))
-            UC10(("Gérer les espaces & équipements"))
-            UC11(("Consulter le Dashboard"))
-        end
-
-        %% Module Notifications
-        subgraph Notif_Module["Notifications"]
-            UC12(("Envoyer emails transactionnels"))
-        end
-
-    end
-
-    %% Relations Acteurs
-    U --> UC1
-    U --> UC2
-    U --> UC3
-    U --> UC4
-    U --> UC5
-    U --> UC6
-    U --> UC7
-
-    A --> UC2
-    A --> UC9
-    A --> UC10
-    A --> UC11
-
-    S --> UC12
-
-    %% Liens d'interaction
-    UC1 ..> UC12
-    UC6 ..> UC12
-    UC7 ..> UC12
-    UC1 ..> UC9
-
----
+<img width="4352" height="8192" alt="CoWorkSpace Reservation Ecosystem-2026-11-26-114243" src="https://github.com/user-attachments/assets/43335afd-15c4-4f61-93cf-366c9c3a4dd5" />
 
 ## 2. Description des Cas d'Utilisation
 
