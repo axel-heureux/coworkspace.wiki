@@ -17,37 +17,37 @@ graph LR
         %% Module Authentification & Profil
         subgraph Auth_Module["Authentification & Profil"]
             UC1(("S'inscrire & Valider Email"))
-            UC2(("S'authentifier (JWT)"))
+            UC2(("S'authentifier JWT"))
             UC3(("Gérer son profil"))
         end
 
         %% Module Espaces & Visualisation
         subgraph View_Module["Visualisation & Consultation"]
             UC4(("Consulter le plan & statut des salles"))
-            UC5(("Filtrer les espaces (type, équipements)"))
+            UC5(("Filtrer les espaces"))
         end
 
         %% Module Réservation
         subgraph Booking_Module["Gestion des Réservations"]
-            UC6(("Réserver un espace (ponctuelle / récurrente)"))
+            UC6(("Réserver un espace"))
             UC7(("Modifier / Annuler une réservation"))
         end
 
         %% Module Administration
         subgraph Admin_Module["Administration"]
             UC9(("Valider manuellement les membres"))
-            UC10(("Gérer les espaces & équipements (CRUD)"))
-            UC11(("Consulter le Dashboard & Taux d'occup."))
+            UC10(("Gérer les espaces & équipements"))
+            UC11(("Consulter le Dashboard"))
         end
 
         %% Module Notifications
         subgraph Notif_Module["Notifications"]
-            UC12(("Envoyer emails (confirmation, rappel, annulation)"))
+            UC12(("Envoyer emails transactionnels"))
         end
 
     end
 
-    %% Relations Acteur Membre
+    %% Relations Acteurs
     U --> UC1
     U --> UC2
     U --> UC3
@@ -56,21 +56,18 @@ graph LR
     U --> UC6
     U --> UC7
 
-    %% Relations Acteur Administrateur
     A --> UC2
     A --> UC9
     A --> UC10
     A --> UC11
 
-    %% Relations Système / Emails
     S --> UC12
 
-    %% Inclusions & Extensions
+    %% Liens d'interaction
     UC1 ..> UC12
     UC6 ..> UC12
     UC7 ..> UC12
     UC1 ..> UC9
-```
 
 ---
 
