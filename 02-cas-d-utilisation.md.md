@@ -4,43 +4,50 @@
 
 ```mermaid
 graph LR
+    %% Définition des acteurs
     subgraph Acteurs
         U[Membre / Utilisateur]
         A[Administrateur]
         S[Système / Worker Email]
     end
 
+    %% Définition du système CoWork'Space
     subgraph CoWorkSpace_System["CoWork'Space MVP"]
         
+        %% Module Authentification & Profil
         subgraph Auth_Module["Authentification & Profil"]
             UC1(("S'inscrire & Valider Email"))
             UC2(("S'authentifier (JWT)"))
             UC3(("Gérer son profil"))
         end
 
+        %% Module Espaces & Visualisation
         subgraph View_Module["Visualisation & Consultation"]
             UC4(("Consulter le plan & statut des salles"))
             UC5(("Filtrer les espaces (type, équipements)"))
         end
 
+        %% Module Réservation
         subgraph Booking_Module["Gestion des Réservations"]
             UC6(("Réserver un espace (ponctuelle / récurrente)"))
             UC7(("Modifier / Annuler une réservation"))
-            UC8(("Exporter mes réservations en PDF"))
         end
 
+        %% Module Administration
         subgraph Admin_Module["Administration"]
             UC9(("Valider manuellement les membres"))
             UC10(("Gérer les espaces & équipements (CRUD)"))
-            UC11(("Consulter le Dashboard & Taux d'occupation"))
+            UC11(("Consulter le Dashboard & Taux d'occup."))
         end
 
+        %% Module Notifications
         subgraph Notif_Module["Notifications"]
-            UC12(("Envoyer emails (confirmation, rappel 24h, annulation)"))
+            UC12(("Envoyer emails (confirmation, rappel, annulation)"))
         end
 
     end
 
+    %% Relations Acteur Membre
     U --> UC1
     U --> UC2
     U --> UC3
@@ -48,19 +55,21 @@ graph LR
     U --> UC5
     U --> UC6
     U --> UC7
-    U --> UC8
 
+    %% Relations Acteur Administrateur
     A --> UC2
     A --> UC9
     A --> UC10
     A --> UC11
 
+    %% Relations Système / Emails
     S --> UC12
 
-    UC1 ..> UC12 : <<include>>
-    UC6 ..> UC12 : <<include>>
-    UC7 ..> UC12 : <<include>>
-    UC1 ..> UC9  : <<requires validation>>
+    %% Inclusions & Extensions
+    UC1 ..> UC12
+    UC6 ..> UC12
+    UC7 ..> UC12
+    UC1 ..> UC9
 ```
 
 ---
