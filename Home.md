@@ -30,4 +30,4 @@ Cliquez sur l'un des liens ci-dessous pour accéder directement à la section so
 ## 💻 Code Source & Guide d'Installation
 
 Pour installer et exécuter l'application localement, consultez les instructions détaillées sur la page principale du dépôt :
-👉 **[Accéder au README principal du projet](..//blob/main/README.md)**
+👉 **[Accéder au README principal du projet](../blob/main/README.md)**
